@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17231d">
+  <title>Happy Holidays — A Little Card</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="scene" aria-label="A cozy holiday living room">
+    <div class="scene-shade" aria-hidden="true"></div>
+    <header class="intro">
+      <p class="eyebrow">A little holiday moment</p>
+      <h1>Something special for you</h1>
+      <p class="hint" id="hint">Tap the card to open your holiday wish.</p>
+    </header>
+
+    <button class="holiday-card" id="holidayCard" type="button"
+            aria-label="Open the Happy Holidays card" aria-expanded="false">
+      <span class="card-inner">
+        <span class="card-cover">
+          <span class="cover-snow" aria-hidden="true">✦　❄　✦</span>
+          <span class="cover-title">Happy<br>Holidays</span>
+          <span class="cover-subtitle">with warm wishes</span>
+          <span class="cover-sprig" aria-hidden="true">❧</span>
+          <span class="open-label">Tap to open</span>
+        </span>
+        <span class="card-inside">
+          <span class="inside-sprig" aria-hidden="true">❄</span>
+          <span class="inside-title">Wishing you</span>
+          <span class="inside-message">Happy Holidays<br>and Happy New Year!</span>
+          <span class="inside-heart" aria-hidden="true">♥</span>
+          <span class="inside-signoff">With warmest wishes</span>
+        </span>
+      </span>
+    </button>
+
+    <p class="footer-note">A little warmth, wherever you are <span aria-hidden="true">♥</span></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
